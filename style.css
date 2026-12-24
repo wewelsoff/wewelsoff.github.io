@@ -1,0 +1,352 @@
+:root {
+    --bg-main: #0D0F12;
+    --bg-card: #14171D;
+    --bg-card-hover: #191D25;
+    --border-color: #252A34;
+    --border-strong: #343B49;
+
+    --text-primary: #F3F5F8;
+    --text-secondary: #98A1B2;
+    --text-muted: #646D7E;
+
+    --accent-amber: #E07A38;
+    --accent-amber-hover: #EB8847;
+    --accent-green: #38A169;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 24px 48px;
+}
+
+/* Верхняя техническая строка */
+.top-status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 16px;
+    margin-bottom: 28px;
+    border-bottom: 1px solid var(--border-color);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-secondary);
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--accent-green);
+}
+
+/* Главный блок */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 40px;
+}
+
+.avatar {
+    width: 108px;
+    height: 108px;
+    border-radius: 14px;
+    object-fit: cover;
+    border: 2px solid var(--border-strong);
+    flex-shrink: 0;
+}
+
+h1 {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+}
+
+.role-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--accent-amber);
+}
+
+.hero-bio {
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin-bottom: 18px;
+    line-height: 1.55;
+}
+
+.hero-bio strong {
+    color: var(--text-primary);
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+/* Кнопки */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+
+.btn-primary {
+    background-color: var(--accent-amber);
+    color: #0D0F12;
+    border: 1px solid var(--accent-amber);
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-amber-hover);
+    border-color: var(--accent-amber-hover);
+}
+
+.btn-secondary {
+    background-color: #1D222B;
+    color: var(--text-primary);
+    border: 1px solid var(--border-strong);
+}
+
+.btn-secondary:hover {
+    background-color: #262C38;
+    border-color: var(--text-secondary);
+}
+
+.btn-ghost {
+    background-color: transparent;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+}
+
+.btn-ghost:hover {
+    color: var(--text-primary);
+    border-color: var(--border-strong);
+}
+
+/* Секции */
+.section {
+    margin-bottom: 36px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+h2 {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+}
+
+.section-header h2 {
+    margin-bottom: 0;
+}
+
+.mono-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent-amber);
+    background: rgba(224, 122, 56, 0.12);
+    border: 1px solid rgba(224, 122, 56, 0.3);
+    padding: 3px 9px;
+    border-radius: 6px;
+}
+
+/* Главный проект Wel+ */
+.featured-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-left: 4px solid var(--accent-amber);
+    border-radius: 14px;
+    padding: 24px;
+}
+
+.featured-head h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.featured-sub {
+    font-size: 14.5px;
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+}
+
+.featured-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.chip {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background-color: #1C2029;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+}
+
+.chip-rust { color: #E89674; border-color: rgba(232, 150, 116, 0.3); }
+.chip-java { color: #F0A848; border-color: rgba(240, 168, 72, 0.3); }
+.chip-cpp  { color: #63B3ED; border-color: rgba(99, 179, 237, 0.3); }
+
+.featured-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Сетка направлений */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.work-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 20px;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.work-card:hover {
+    background-color: var(--bg-card-hover);
+    border-color: var(--border-strong);
+}
+
+.work-code {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent-amber);
+    display: block;
+    margin-bottom: 8px;
+}
+
+.work-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.work-card p {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+/* Теги технологий */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 7px 13px;
+    border-radius: 8px;
+}
+
+/* Уведомление */
+.toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(60px);
+    background-color: var(--text-primary);
+    color: var(--bg-main);
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.25s ease;
+}
+
+.toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border-color);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+@media (max-width: 640px) {
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+    h1 { font-size: 26px; }
+}
